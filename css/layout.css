@@ -144,7 +144,7 @@ span {
 
 @media (prefers-color-scheme: dark) {
   body {
-    background-color: #000000;
+    background-color: #1c1d1f;
   }
 
   .footer {
